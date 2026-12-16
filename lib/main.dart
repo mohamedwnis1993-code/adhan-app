@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
                 ListTile(
                   title: Text(e.key),
                   trailing: Text(
-                    TimeOfDay.fromDateTime(e.value).format(context),
+                    '${e.value.hour.toString().padLeft(2, '0')}:${e.value.minute.toString().padLeft(2, '0')}',
                   ),
                 ),
             ],
